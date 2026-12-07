@@ -7,6 +7,16 @@ Strategic concept papers and published releases.
 <div class="writing-feed">
 
 <article class="writing-entry">
+<a class="writing-entry-media" href="./AI-Enablement.html"><img src="../assets/white-papers/ai-enablement/hero.webp" alt="" /></a>
+<div class="writing-entry-body">
+<p class="writing-meta"><time datetime="2026-12-06">2026-12-06</time> · White Paper · v0.3</p>
+<h3><a href="./AI-Enablement.html">AI Enablement: Power, data, and proof</a></h3>
+<p>Enterprise AI depends on three systems that most strategies treat separately: power, data, and proof. This paper uses the public record of the New York Power Authority, and a century of power-hungry industry at Massena, to show why those systems are dependencies.</p>
+<p class="writing-entry-actions"><a href="./AI-Enablement.html">Read white paper →</a></p>
+</div>
+</article>
+
+<article class="writing-entry">
 <a class="writing-entry-media" href="./Agent-Coop.html"><img src="../assets/white-papers/agent-coop/hero.webp" alt="" /></a>
 <div class="writing-entry-body">
 <p class="writing-meta"><time datetime="2026-10-17">2026-10-17</time> · White Paper · v0.3</p>

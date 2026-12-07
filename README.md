@@ -92,11 +92,13 @@ Architecture narratives by specialty — career history on the **[Resume](https:
 | [**Identity & Access**](https://github.com/zlatko-lakisic/zlatko-lakisic/blob/main/Identity/README.md) | Security architects, IAM engineers | Enterprise federation, zero-trust segmentation, credential governance |
 | [**Local AI and MCP Architecture**](https://github.com/zlatko-lakisic/zlatko-lakisic/blob/main/Engineering/Local-AI-MCP.md) | Principal engineers, architects | Why MCP matters, enterprise use cases, security, local vs cloud |
 | [**Infrastructure and Home Lab**](https://github.com/zlatko-lakisic/zlatko-lakisic/blob/main/Engineering/Infrastructure.md) | Platform engineers, SREs | Proxmox topology, VLAN isolation, NVR/AI stack |
-| [**White Papers**](https://github.com/zlatko-lakisic/zlatko-lakisic/blob/main/White-Papers/README.md) | Operators, architects, healthcare IT, policy peers | Agent Co-op · COMSTAR Game AI · Ledger · COMSTAR · Grid Intelligence · FUSION — read, listen, or download PDF |
+| [**White Papers**](https://github.com/zlatko-lakisic/zlatko-lakisic/blob/main/White-Papers/README.md) | Operators, architects, healthcare IT, policy peers | AI Enablement · Agent Co-op · COMSTAR Game AI · Ledger · COMSTAR · Grid Intelligence · FUSION — read, listen, or download PDF |
 | [**Recommendations**](https://github.com/zlatko-lakisic/zlatko-lakisic/blob/main/Recommendations/README.md) | Recruiters, hiring managers | Nine recommendations with excerpts from directors and client partners |
 | [**Writing**](https://github.com/zlatko-lakisic/zlatko-lakisic/blob/main/Writing/README.md) | Recruiters, peers, clients | Posts and articles |
 
 ## White Papers
+
+[**AI Enablement**](https://github.com/zlatko-lakisic/zlatko-lakisic/blob/main/White-Papers/AI-Enablement.md) — Power, data, and proof (v0.3). [Download PDF](https://github.com/zlatko-lakisic/white-papers-ai-enablement/raw/main/AI-ENABLEMENT_WhitePaper_v0.3.pdf)
 
 [**Agent Co-op**](https://github.com/zlatko-lakisic/zlatko-lakisic/blob/main/White-Papers/Agent-Coop.md) — The person is not the message bus (v0.3). [Download PDF](https://github.com/zlatko-lakisic/white-papers-agent-coop/raw/main/AGENT-COOP_WhitePaper_v0.3.pdf)
 

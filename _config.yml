@@ -51,6 +51,10 @@ defaults:
       path: "White-Papers/Agent-Coop.md"
     values:
       layout: whitepaper
+  - scope:
+      path: "White-Papers/AI-Enablement.md"
+    values:
+      layout: whitepaper
 
 exclude:
   - Gemfile
